@@ -12,8 +12,7 @@
 </p>
 
 <p align="center">
-  Yiqi Wang, Jiaqi Zhang, Taotao Cai, Zirui Liu, Zhangkai Wu, Zequn Sun,
-  Manqing Dong, Mingkai Zheng, Yanming Zhu
+  Yiqi Wang, Jiaqi Zhang, Zhangkai Wu, Taotao Cai, Zirui Liu, Zequn Sun, Mingkai Zheng, Manqing Dong, Yu-Xuan Qiu, Xuefei Yin, Yanming Zhu
 </p>
 
 > This repository hosts the survey manuscript, figures, and reading guide for
